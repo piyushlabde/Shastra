@@ -1,0 +1,7 @@
+numpy>=1.21.0
+matplotlib>=3.4.0
+sounddevice>=0.4.4
+librosa>=0.9.0
+tensorflow>=2.10.0
+scipy>=1.7.0
+PyWavelets>=1.2.0
